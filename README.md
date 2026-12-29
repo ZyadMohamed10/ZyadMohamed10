@@ -23,4 +23,4 @@ Python · SQL Server · Power BI · Excel · Tableau
 - Microsoft Power BI Specialist certification (DEPI)
 - Football data analysis training with XG Hub and RakTech
 
-📍 Al Mahalla Al Kubra, Egypt
+📍 El-Mahalla El-Kubra, Egypt
